@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable [
+  <!ELEMENT timeTable (complexes, lessons)>
+  <!ELEMENT complexes (complex+)>
+  <!ELEMENT complex (name, address)>
+  <!ELEMENT lessons (lesson+)>
+  <!ELEMENT lesson (date, time)>
+  <!ELEMENT date (#PCDATA)>
+  <!ELEMENT time (#PCDATA)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT address (#PCDATA)>
+  <!ATTLIST lesson no CDATA #REQUIRED>
+  <!ATTLIST complex code ID #REQUIRED>
+  <!ATTLIST lesson complex_code IDREF #REQUIRED>
+]> 
+
+<timeTable>
+  <complexes>
+    <complex code="SPT001">
+      <name>Фитнес-центр "Олимп"</name>
+      <address>ул. Греции, 15</address>
+    </complex>
+    <complex code="SPT002">
+      <name>Банный комплекс "Лагуна"</name>
+      <address>пр. Нептуна, 101</address>
+    </complex>
+    <complex code="SPT003">
+      <name>Бассейн "Весна"</name>
+      <address>пр. Вернандского, 9</address>
+    </complex>
+  </complexes>
+  
+  <lessons>
+    <lesson no="1" complex_code="SPT001">
+      <date>2026-01-15</date>
+      <time>10:00-11:30</time>
+    </lesson>
+    <lesson no="2" complex_code="SPT002">
+      <date>2026-01-16</date>
+      <time>14:00-15:30</time>
+    </lesson>
+    <lesson no="3" complex_code="SPT001">
+      <date>2026-01-17</date>
+      <time>09:00-10:30</time>
+    </lesson>
+    <lesson no="4" complex_code="SPT003">
+      <date>2026-01-18</date>
+      <time>16:00-17:30</time>
+    </lesson>
+  </lessons>
+</timeTable>
